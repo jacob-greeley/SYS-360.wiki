@@ -3,8 +3,11 @@
 ## About
 
 **Name:** Jacob Greeley
+
 **Course:** SYS-360 Cloud Administration & Deployment
+
 **Institution:** Champlain College
+
 **Professor:** Furkan Paligu
 
 
