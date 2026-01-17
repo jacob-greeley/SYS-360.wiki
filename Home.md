@@ -6,6 +6,7 @@
 **Course:** SYS-360 Cloud Admin and Deploy
 **Institution:** Champlain College  
 **Instructor:** Furkan Paligu
+
 ---
 ## Purpose
 Welcome to my technical journal for **SYS-360**! This wiki serves as a comprehensive documentation repository for all labs, class notes, and technical concepts covered throughout the semester. The journal includes detailed walkthroughs, configuration guides, troubleshooting steps, and insights gained from hands-on system administration work in both Linux and Windows environments.
